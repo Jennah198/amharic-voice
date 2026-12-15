@@ -1,0 +1,2 @@
+{"engine": "qwen", "set": "fleurs", "clips": 30, "cer": 0.0824, "wer": 0.2659, "audio_min": 6.2, "rtf": 1.841, "load_s": 7.2}
+{"engine": "qwen", "set": "addis", "clips": 12, "cer": 0.1774, "wer": 0.4502, "audio_min": 8.4, "rtf": 2.519, "load_s": 6.8}

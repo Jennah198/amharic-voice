@@ -1,0 +1,11 @@
+# Extra packages used only to compare candidate models (not needed to run the app)
+torch          # install from https://download.pytorch.org/whl/cpu
+torchaudio
+transformers
+qwen-asr==0.0.6
+pyctcdecode
+kenlm
+soundfile
+pandas
+pyarrow<19
+jiwer

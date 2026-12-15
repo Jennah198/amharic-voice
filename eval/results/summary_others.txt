@@ -1,0 +1,12 @@
+{"engine": "addis", "set": "fleurs", "clips": 30, "cer": 0.0449, "wer": 0.1475, "audio_min": 6.2, "rtf": 1.327, "load_s": 1.4}
+{"engine": "addis", "set": "addis", "clips": 12, "cer": 0.0315, "wer": 0.1323, "audio_min": 8.4, "rtf": 1.365, "load_s": 2.0}
+{"engine": "addis", "set": "shewa", "clips": 12, "cer": 0.0528, "wer": 0.1785, "audio_min": 9.9, "rtf": 1.096, "load_s": 3.6}
+{"engine": "addis", "set": "gonder", "clips": 12, "cer": 0.0651, "wer": 0.2408, "audio_min": 7.0, "rtf": 0.972, "load_s": 1.0}
+{"engine": "hohe", "set": "fleurs", "clips": 30, "cer": 0.0404, "wer": 0.1293, "audio_min": 6.2, "rtf": 0.39, "load_s": 4.5}
+{"engine": "hohe", "set": "addis", "clips": 12, "cer": 0.0384, "wer": 0.165, "audio_min": 8.4, "rtf": 0.675, "load_s": 2.4}
+{"engine": "hohe", "set": "shewa", "clips": 12, "cer": 0.0411, "wer": 0.1621, "audio_min": 9.9, "rtf": 0.766, "load_s": 3.0}
+{"engine": "hohe", "set": "gonder", "clips": 12, "cer": 0.0575, "wer": 0.2101, "audio_min": 7.0, "rtf": 0.668, "load_s": 2.8}
+{"engine": "saarai", "set": "fleurs", "clips": 30, "cer": 0.0308, "wer": 0.1093, "audio_min": 6.2, "rtf": 0.398, "load_s": 39.4}
+{"engine": "saarai", "set": "addis", "clips": 12, "cer": 0.0418, "wer": 0.1748, "audio_min": 8.4, "rtf": 0.683, "load_s": 37.3}
+{"engine": "saarai", "set": "shewa", "clips": 12, "cer": 0.0313, "wer": 0.1216, "audio_min": 9.9, "rtf": 0.752, "load_s": 37.7}
+{"engine": "saarai", "set": "gonder", "clips": 12, "cer": 0.0489, "wer": 0.1794, "audio_min": 7.0, "rtf": 0.71, "load_s": 38.3}

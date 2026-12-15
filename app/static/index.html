@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ቃል · Amharic voice to text</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>ቃል</h1>
+      <p class="sub">Amharic voice to text · runs on this computer</p>
+    </header>
+
+    <section class="recorder" aria-label="Recorder">
+      <button id="mic" class="mic" type="button" aria-label="Start recording">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-2.08A7 7 0 0 0 19 12h-2Z"/></svg>
+      </button>
+      <div class="state">
+        <div id="status" class="status" role="status">Press the microphone and speak</div>
+        <div id="timer" class="timer" aria-live="off">0:00</div>
+      </div>
+      <button id="stop" class="stop" type="button" hidden>Stop recording</button>
+    </section>
+
+    <div id="notice" class="notice" role="alert" hidden></div>
+
+    <section class="transcript">
+      <div id="live" class="live" aria-live="polite" hidden></div>
+      <textarea id="text" spellcheck="false" placeholder="Your transcript appears here. You can edit it."
+        aria-label="Transcript"></textarea>
+      <div class="actions">
+        <audio id="playback" controls hidden></audio>
+        <span class="spacer"></span>
+        <button id="copy" type="button">Copy</button>
+        <button id="download" type="button">Download .txt</button>
+        <button id="clear" type="button" class="quiet">Clear</button>
+      </div>
+    </section>
+
+    <footer>Say <b>የሳቅ ኢሞጂ</b> for 😂, <b>የፍቅር ኢሞጂ</b> for ❤️. Nothing leaves this device.</footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

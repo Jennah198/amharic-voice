@@ -1,0 +1,178 @@
+{
+  "_help": "Each entry: the emoji, and the words a speaker says before the word ኢሞጂ (or 'emoji'). Leave off the leading የ: 'ሳቅ' matches both 'የሳቅ ኢሞጂ' and 'ሳቅ ኢሞጂ'. Multi-word phrases are fine ('የተሰበረ ልብ'). Spelling variants of homophone letters (ሳ/ሣ, ሀ/ሐ/ኀ, አ/ዐ, ጸ/ፀ) are matched automatically. Restart the server after editing. English trigger words that are everyday verbs (love, like, cry...) are left out on purpose: 'I love emoji' is a normal sentence.",
+  "emojis": [
+    {
+      "emoji": "😂",
+      "say": [
+        "ሳቅ",
+        "ሳቁ",
+        "መሳቅ",
+        "ሳቂታ",
+        "ስቅ",
+        "laughing",
+        "lol"
+      ]
+    },
+    {
+      "emoji": "😭",
+      "say": [
+        "ልቅሶ",
+        "ለቅሶ",
+        "ማልቀስ",
+        "ልቅሶው",
+        "ለቅሶው",
+        "እንባ",
+        "crying"
+      ]
+    },
+    {
+      "emoji": "😊",
+      "say": [
+        "ደስታ",
+        "ደስታው",
+        "ደስ መሰኘት",
+        "happy",
+        "smiling"
+      ]
+    },
+    {
+      "emoji": "😀",
+      "say": [
+        "ፈገግታ",
+        "ፈገግ"
+      ]
+    },
+    {
+      "emoji": "💃",
+      "say": [
+        "ዳንስ",
+        "ዳንሱ",
+        "ጭፈራ",
+        "ጭፈራው",
+        "መደነስ",
+        "dancing"
+      ]
+    },
+    {
+      "emoji": "❤️",
+      "say": [
+        "ፍቅር",
+        "ፍቅሩ",
+        "ልብ",
+        "heart"
+      ]
+    },
+    {
+      "emoji": "💔",
+      "say": [
+        "የተሰበረ ልብ",
+        "ተሰበረ ልብ",
+        "ልብ ስብራት",
+        "broken heart"
+      ]
+    },
+    {
+      "emoji": "😮",
+      "say": [
+        "ሚያስገርም",
+        "ሚገርም",
+        "መገረም",
+        "ግርምት",
+        "አግራሞት",
+        "surprise",
+        "surprised"
+      ]
+    },
+    {
+      "emoji": "😢",
+      "say": [
+        "ሀዘን",
+        "ሀዘኑ",
+        "ማዘን",
+        "sad"
+      ]
+    },
+    {
+      "emoji": "😡",
+      "say": [
+        "ንዴት",
+        "ቁጣ",
+        "መናደድ",
+        "angry"
+      ]
+    },
+    {
+      "emoji": "😴",
+      "say": [
+        "እንቅልፍ",
+        "sleepy"
+      ]
+    },
+    {
+      "emoji": "👍",
+      "say": [
+        "እሺ",
+        "ጥሩ",
+        "አውራ ጣት",
+        "thumbs up"
+      ]
+    },
+    {
+      "emoji": "🙏",
+      "say": [
+        "ምስጋና",
+        "ፀሎት",
+        "ጸሎት",
+        "thanks"
+      ]
+    },
+    {
+      "emoji": "🎉",
+      "say": [
+        "በዓል",
+        "ድግስ",
+        "እንኳን ደስ አለህ",
+        "እንኳን ደስ አለሽ",
+        "party",
+        "celebration"
+      ]
+    },
+    {
+      "emoji": "🔥",
+      "say": [
+        "እሳት"
+      ]
+    },
+    {
+      "emoji": "😍",
+      "say": [
+        "መውደድ",
+        "የፍቅር አይን",
+        "heart eyes"
+      ]
+    },
+    {
+      "emoji": "🤔",
+      "say": [
+        "ማሰብ",
+        "ሀሳብ",
+        "thinking"
+      ]
+    },
+    {
+      "emoji": "😎",
+      "say": [
+        "መነጽር"
+      ]
+    },
+    {
+      "emoji": "👏",
+      "say": [
+        "ጭብጨባ",
+        "ማጨብጨብ",
+        "clap",
+        "clapping"
+      ]
+    }
+  ]
+}

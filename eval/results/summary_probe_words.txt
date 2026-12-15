@@ -1,0 +1,4 @@
+{"engine": "addis", "clips": 60, "raw_english": 0, "restored_english": 1, "restored_rate": 0.017, "wrong_extra_english_words": 9}
+{"engine": "hohe", "clips": 60, "raw_english": 0, "restored_english": 1, "restored_rate": 0.017, "wrong_extra_english_words": 9}
+{"engine": "saarai", "clips": 60, "raw_english": 0, "restored_english": 1, "restored_rate": 0.017, "wrong_extra_english_words": 11}
+{"engine": "qwen", "clips": 60, "raw_english": 0, "restored_english": 2, "restored_rate": 0.033, "wrong_extra_english_words": 8}
